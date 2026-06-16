@@ -45,7 +45,7 @@ Mime-Version: 1.0
               </tr>
             </table>
           </td>
-          <td class="evo-textcell" valign="middle" style="padding-left:22px;">
+          <td class="evo-textcell" valign="middle" width="100%" style="width:100%;padding-left:22px;">
 
             <div class="evo-name" style="font-family:'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;font-size:19px;line-height:1.2;color:#1A1A1A;font-weight:700;letter-spacing:-0.2px;">Tao <span style="text-transform:uppercase;">Benaouda</span></div>
             <div style="font-family:'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;font-size:13px;color:#6B7280;padding-top:3px;">Business &amp; Op&eacute;rations</div>
@@ -65,7 +65,6 @@ Mime-Version: 1.0
   </tr>
 </table>
 <!-- ===== Fin signature ===== -->
-
 EVOSIGEOF
 
 # 3) Localiser les dossiers Signatures (local + iCloud)
